@@ -1,6 +1,6 @@
 repos:
   - repo: https://github.com/psf/black
-    rev: c6755bb741b6481d6b3d3bb563c83fa060db96c9
+    rev: d90b523343f036139c25bec90a5f3cc13945b33f  # 26.12.0
     hooks:
       - id: black
         language_version: python3
