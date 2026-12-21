@@ -316,8 +316,9 @@ def add_object(ctx, object_cid, object_cid_stdin, pad_object_cid):
 
     # Make the object commitment.
     receipt = vbc.add_object(object_cid_value)
-    # Format the transactionHash as a string to facilitate JSON conversions.
-    receipt["transactionHash"] = receipt["transactionHash"].hex()
+    # Web3 returns bytes; the Forwarder already returns a hex string.
+    if not isinstance(receipt["transactionHash"], str):
+        receipt["transactionHash"] = receipt["transactionHash"].hex()
     # Print the receipt with double quotes to produce valid JSON.
     click.echo("Added object = " + pprint.pformat(receipt).replace("'", '"'))
 
