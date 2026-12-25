@@ -491,9 +491,9 @@ ckzg==2.1.7 \
 click==8.5.1 \
     --hash=sha256:8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37 \
     --hash=sha256:9bbfada76703fd1d784b83eea012e3e8c6a001a876543ef104fa56aaaeb072b4
-cloup==4.1.0 \
-    --hash=sha256:4c0e2d61d1934c73037063d47284acc03c9933f3711cb071619aec33e19ba9db \
-    --hash=sha256:c4757c8f099ba635f196eb11b9ba329b67dcb3c0b8c864513cca4def0b631838
+cloup==4.1.1 \
+    --hash=sha256:2e498b1b0e6fcb9bada23ee321146d5388077ecd08eab0b4e63420accb4ea905 \
+    --hash=sha256:9a2652bd47062e4766e54c8306705f957943a7376b629c42566d360fd487022f
 cytoolz==1.1.0 \
     --hash=sha256:02feeeda93e1fa3b33414eb57c2b0aefd1db8f558dd33fdfcce664a0f86056e4 \
     --hash=sha256:047defa7f5f9a32f82373dbc3957289562e8a3fa58ae02ec8e4dca4f43a33a21 \
@@ -1851,9 +1851,9 @@ sphinx==9.0.4 \
 sphinx-argparse-cli==1.24.6 \
     --hash=sha256:1944cddab809978e84759b30e0eeeefbb04c06f2a91b6e588b33375256bec3a6 \
     --hash=sha256:4d5b4eccd881390a8ab59f0253e7634c7f2574c4dbdde5ecef5f62e115ee0af2
-sphinx-click==6.2.0 \
-    --hash=sha256:1fb1851cb4f2c286d43cbcd57f55db6ef5a8d208bfc3370f19adde232e5803d7 \
-    --hash=sha256:fc78b4154a4e5159462e36de55b8643747da6cda86b3b52a8bb62289e603776c
+sphinx-click==6.3.0 \
+    --hash=sha256:2bff8b793c9ffd65609409e15a65f1f019caf02ad160ebe8837b1fa4e1bc1bc0 \
+    --hash=sha256:5d2200a86316f2c75490f148268df66dffd74dc480ef8bdd0c5a8098c954cd38
 sphinx-markdown-builder==0.6.11 \
     --hash=sha256:acfb94d6ee66c7a47da0ca0420578fa16f115812af25b8fd21755d5909aacf51 \
     --hash=sha256:ba3bf33e0e42ff30ae686ac73957a95e6d045790dcfbaca012dd8ae01794e577
